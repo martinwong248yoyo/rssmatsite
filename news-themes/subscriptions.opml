@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>新闻主题订阅 · 2026-11-30</title></head><body>
+<opml version="2.0"><head><title>新闻主题订阅 · 2026-12-01</title></head><body>
   <outline text="国际新闻 · 中东">
     <outline type="rss" text="中东其他" xmlUrl="https://martinwong248yoyo.github.io/rssmatsite/news-themes/u4e2d-u4e1c-u5176-u.xml"/>
     <outline type="rss" text="以伊冲突与伊朗" xmlUrl="https://martinwong248yoyo.github.io/rssmatsite/news-themes/iran-israel.xml"/>
@@ -40,6 +40,7 @@
     <outline type="rss" text="健康 · 养生 · 科普" xmlUrl="https://martinwong248yoyo.github.io/rssmatsite/news-themes/china-health.xml"/>
     <outline type="rss" text="周边与两岸" xmlUrl="https://martinwong248yoyo.github.io/rssmatsite/news-themes/taiwan-strait.xml"/>
     <outline type="rss" text="社会案件与法治" xmlUrl="https://martinwong248yoyo.github.io/rssmatsite/news-themes/china-crime-law.xml"/>
+    <outline type="rss" text="西藏地震" xmlUrl="https://martinwong248yoyo.github.io/rssmatsite/news-themes/tibet-quake.xml"/>
   </outline>
   <outline text="科技 · AI">
     <outline type="rss" text="AI 行业与科技公司" xmlUrl="https://martinwong248yoyo.github.io/rssmatsite/news-themes/tech-ai.xml"/>
