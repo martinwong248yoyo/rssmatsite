@@ -1,9 +1,9 @@
 # Update Report
 
-- Updated articles this run: `2`
-- New articles inserted: `1`
-- Existing articles updated: `1`
-- Run time: `2026-12-04 08:00:57 CST` to `2026-12-04 08:12:02 CST`
+- Updated articles this run: `4`
+- New articles inserted: `0`
+- Existing articles updated: `4`
+- Run time: `2026-12-04 10:00:34 CST` to `2026-12-04 10:10:43 CST`
 - Update command: `npm run refresh:yujing -- --headless`
 - Recent-days filter: `3`
 
@@ -11,16 +11,16 @@
 
 - Fetch pipeline completed successfully.
 - Source feeds processed: `2`
-- Fetched articles: `2`
-- Inserted articles: `1`
-- Updated articles: `1`
+- Fetched articles: `4`
+- Inserted articles: `0`
+- Updated articles: `4`
 - Deduped articles: `0`
 - Unchanged articles: `0`
 
 ## Feed-Level Changes
 
-- `数字生命卡兹克-公众号`: fetched=`1`, inserted=`1`, updated=`0`, deduped=`0`, unchanged=`0`
-- `热门AI公众号更新追踪`: fetched=`1`, inserted=`0`, updated=`1`, deduped=`0`, unchanged=`0`
+- `新智元-公众号`: fetched=`2`, inserted=`0`, updated=`2`, deduped=`0`, unchanged=`0`
+- `量子位-公众号`: fetched=`2`, inserted=`0`, updated=`2`, deduped=`0`, unchanged=`0`
 
 ## Category Snapshot
 
