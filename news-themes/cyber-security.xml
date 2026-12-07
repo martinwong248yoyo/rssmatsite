@@ -2,7 +2,30 @@
 <rss version="2.0"><channel>
 <title>科技 · AI › 网络安全事件</title>
 <link>https://martinwong248yoyo.github.io/rssmatsite/news-themes/cyber-security.xml</link>
-<description>2026-12-06 主题订阅：科技 · AI › 网络安全事件（0 篇）</description>
-<lastBuildDate>Sun, 06 Dec 2026 21:47:56 +0800</lastBuildDate>
+<description>2026-12-07 主题订阅：科技 · AI › 网络安全事件（1 篇）</description>
+<lastBuildDate>Mon, 07 Dec 2026 21:51:16 +0800</lastBuildDate>
 <generator>matAgent_InfoSource theme-classifier v2</generator>
+<item>
+<title>【英伟达GPU曝出】英伟达GPU曝出安全漏洞！黑客借此入侵数据中心、植入恶意软件</title>
+<link>https://wallstreetcn.com/articles/3787492</link>
+<guid isPermaLink="true">https://wallstreetcn.com/articles/3787492</guid>
+<pubDate>Mon, 07 Dec 2026 15:14:28 +0800</pubDate>
+<source>华尔街见闻</source>
+<description><![CDATA[<p>韩国云计算服务商NHN Cloud运营的关键数据中心遭到黑客攻击，攻击者利用了 英伟达GPU驱动程序的安全漏洞 ，导致客户的虚拟服务器暴露于外部威胁之中。</p>]]>
+<![CDATA[<p>综合韩国媒体etnews及The Herald Business 12月7日报道，此次入侵事件针对的是 光州（Gwangju）数据中心 。黑客成功获取了未经授权的访问权限并 安装了恶意软件 ，目前相关机构正在对具体的入侵路径和受损范围展开全面调查。</p>]]>
+<![CDATA[<p>NHN Cloud于 12月5日正式确认了此次安全漏洞 ，并表示虽然目前尚未证实有个人数据泄露，但 客户租赁服务器上运行的服务内容已暴露于外部 。该公司已采取紧急安全措施，并向韩国网络安全监管机构报告了该事件。</p>]]>
+<![CDATA[<p>这一事件直接引发了市场对云基础设施底层硬件漏洞风险的关注。为将客户损失降至最低， NHN Cloud目前已设立损害救济索赔中心 ，并要求受影响客户排查特定的外部IP地址通信记录。</p>]]>
+<![CDATA[<p><strong>攻击路径：利用GPU驱动漏洞潜入</strong></p>]]>
+<![CDATA[<p>根据NHN Cloud最新在官网发布的《关于安全漏洞及损害的通知》，最初的入侵尝试发生在 11月29日凌晨5点25分左右 。攻击者利用了 特定英伟达GPU驱动程序中的漏洞 ，成功突破了光州数据中心内的一个容器（container）。</p>]]>
+<![CDATA[<p>此次未经授权的外部访问和恶意软件安装活动 持续至12月5日 ，NHN Cloud在当天最终确认了云服务的安全防线已被突破。</p>]]>
+<![CDATA[<p><strong>影响范围：底层架构感染波及客户实例</strong></p>]]>
+<![CDATA[<p>在攻击过程中，黑客的恶意软件感染了部分 虚拟机管理程序（hypervisor） 。虚拟机管理程序是一种将单一物理服务器划分为多个虚拟服务器进行运行和管理的软件工具。</p>]]>
+<![CDATA[<p>NHN Cloud的一位官员解释称，底层架构的感染意味着 客户租赁的虚拟服务器（即客户实例）上的服务内容已被暴露 。调查人员在受损的虚拟机管理程序上，发现了部分客户实例与外部进行通信的痕迹。</p>]]>
+<![CDATA[<p>尽管系统遭到深度入侵，但NHN Cloud在声明中强调， 截至目前尚未确认发生个人数据泄露 。公司正在进一步核实事件的具体原因和确切的受损规模。</p>]]>
+<![CDATA[<p><strong>紧急响应：封锁恶意IP并启动理赔程序</strong></p>]]>
+<![CDATA[<p>在确认遭遇黑客攻击后，NHN Cloud立即实施了紧急安全干预。措施包括 封锁用于攻击的外部服务器IP地址、隔离攻击经过的传输节点、应用安全补丁以及更换认证凭据 。</p>]]>
+<![CDATA[<p>公司公布了涉事的两个外部通信IP地址，分别为 “84.32.70.155”和“66.165.226.43” 。NHN Cloud提示客户，若确认与这些IP存在通信记录，公司将提供进一步的验证和分析支持。</p>]]>
+<![CDATA[<p>目前，NHN Cloud已依法向 韩国互联网振兴院（KISA） 提交了违规报告。同时，公司正在向受影响的客户发送单独通知，并 运营一个损害救济索赔中心 以处理后续事宜。NHN Cloud对此次安全漏洞引发的担忧致歉，并承诺将加强安全系统以防止类似问题再次发生。</p>]]>
+<![CDATA[<p>本文来自华尔街见闻，欢迎下载APP查看更多</p>]]></description>
+</item>
 </channel></rss>
