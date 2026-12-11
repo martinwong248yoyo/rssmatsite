@@ -1,7 +1,7 @@
 {
-  "timestamp": "20261211-200057",
-  "started_at": "2026-12-11 20:00:57 CST",
-  "finished_at": "2026-12-11 20:04:48 CST",
+  "timestamp": "20261211-220022",
+  "started_at": "2026-12-11 22:00:22 CST",
+  "finished_at": "2026-12-11 22:08:00 CST",
   "command": "npm run refresh:yujing -- --headless",
   "settings": {
     "recent_days": 3,
