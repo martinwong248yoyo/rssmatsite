@@ -1,146 +1,157 @@
-# 新闻主题 Feed · 2026-12-14
+# 新闻主题 Feed · 2026-12-15
 
-> 五源（环球时报/央视新闻/南方周末/华尔街见闻/财新）今日共 68 篇，AI 精读归入 18 个主题；
+> 五源（环球时报/央视新闻/南方周末/华尔街见闻/财新）今日共 81 篇，AI 精读归入 18 个主题；
 > 累计订阅主题 48 个（当日无新文章的主题 feed 为空频道，订阅保留）。
 > Feedly 导入 subscriptions.opml：文件夹 = 一级主题，订阅 = 二级子主题，标题前缀【关键词】。
 > 排版：description 段落化 HTML（本页功能标识用文字，不使用 emoji）。
 
-## 国际新闻 · 中东
+## 国际新闻 · 欧洲
 
-### 以伊冲突与伊朗 <sub>iran-israel.xml</sub>（3）
+### 英国政治 <sub>uk-politics.xml</sub>（2）
 
-- 【霍尔木兹海峡】[伊朗称5艘油轮在霍尔木兹海峡触雷起火，事发时有美国军机为部分船只护航；美方否认有船只触雷，称海峡主要航道水雷已清除、航道保持畅通](http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E4%BC%8A%E6%9C%97%E7%A7%B05%E8%89%98%E6%B2%B9%E8%BD%AE%E5%9C%A8%E9%9C%8D%E5%B0%94%E6%9C%A8%E5%85%B9%E6%B5%B7%E5%B3%A1%E8%A7%A6%E9%9B%B7%E8%B5%B7%E7%81%AB%EF%BC%8C%E4%BA%8B%E5%8F%91%E6%97%B6%E6%9C%89%E7%BE%8E%E5%9B%BD%E5%86%9B%E6%9C%BA%E4%B8%BA%E9%83%A8%E5%88%86%E8%88%B9%E5%8F%AA%E6%8A%A4%E8%88%AA%EF%BC%9B%E7%BE%8E%E6%96%B9%E5%90%A6%E8%AE%A4%E6%9C%89%E8%88%B9%E5%8F%AA%E8%A7%A6%E9%9B%B7%EF%BC%8C%E7%A7%B0%E6%B5%B7%E5%B3%A1%E4%B8%BB%E8%A6%81%E8%88%AA%E9%81%93%E6%B0%B4%E9%9B%B7%E5%B7%B2%E6%B8%85%E9%99%A4%E3%80%81%E8%88%AA%E9%81%93%E4%BF%9D%E6%8C%81%E7%95%85%E9%80%9A) — 12-14 15:38 · 环球时报
-- 【伊朗外长时隔15】[伊朗外长时隔15年访问利比亚，推动双边关系持续恢复，分析人士：伊朗正寻求拓展对外交往空间，减少外交孤立](http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E4%BC%8A%E6%9C%97%E5%A4%96%E9%95%BF%E6%97%B6%E9%9A%9415%E5%B9%B4%E8%AE%BF%E9%97%AE%E5%88%A9%E6%AF%94%E4%BA%9A%EF%BC%8C%E6%8E%A8%E5%8A%A8%E5%8F%8C%E8%BE%B9%E5%85%B3%E7%B3%BB%E6%8C%81%E7%BB%AD%E6%81%A2%E5%A4%8D%EF%BC%8C%E5%88%86%E6%9E%90%E4%BA%BA%E5%A3%AB%EF%BC%9A%E4%BC%8A%E6%9C%97%E6%AD%A3%E5%AF%BB%E6%B1%82%E6%8B%93%E5%B1%95%E5%AF%B9%E5%A4%96%E4%BA%A4%E5%BE%80%E7%A9%BA%E9%97%B4%EF%BC%8C%E5%87%8F%E5%B0%91%E5%A4%96%E4%BA%A4%E5%AD%A4%E7%AB%8B) — 12-14 14:36 · 环球时报
-- 【霍尔木兹海峡】[伊朗称五艘商船在霍尔木兹海峡触雷，美军中央司令部否认，称国际航道安全无雷](https://wallstreetcn.com/articles/3787996) — 12-14 08:27 · 华尔街见闻
+- 【黄金】[9月下旬起抛售，卖掉近半黄金储备！澳大利亚会重蹈英国1999年覆辙吗？](https://wallstreetcn.com/articles/3788104) — 12-15 10:57 · 华尔街见闻
+- 【伯纳姆】[习近平会见英国首相伯纳姆](http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E6%96%B0%E9%97%BB+%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E8%A7%81%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E4%BC%AF%E7%BA%B3%E5%A7%86) — 12-15 08:55 · 央视新闻
 
-## 国际新闻 · 美洲
+### 法国骚乱与政治 <sub>france-unrest.xml</sub>（2）
 
-### 特朗普政府 <sub>us-trump-admin.xml</sub>（1）
+- 【马克龙】[习近平会见法国总统马克龙](http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E6%96%B0%E9%97%BB+%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E8%A7%81%E6%B3%95%E5%9B%BD%E6%80%BB%E7%BB%9F%E9%A9%AC%E5%85%8B%E9%BE%99) — 12-15 09:18 · 央视新闻
+- 【法国总理闯过四轮】[法国总理闯过四轮不信任投票，2027年预算案过关在望，法债压力缓解](https://wallstreetcn.com/articles/3788082) — 12-15 07:03 · 华尔街见闻
 
-- 【特朗普】[币圈折戟，特朗普家族企业转向“核聚变”](https://wallstreetcn.com/articles/3787993) — 12-14 08:15 · 华尔街见闻
+### 欧洲其他 <sub>europe-misc.xml</sub>（1）
+
+- 【电价远高于世界，】[电价远高于世界，拖累数据中心建设！摩根大通警告：“依赖进口能源”已成欧洲最大“战略脆弱”](https://wallstreetcn.com/articles/3788097) — 12-15 08:21 · 华尔街见闻
 
 ## 国际新闻 · 亚太
 
-### 印度 <sub>u5370-u5ea6.xml</sub>（1）
+### 朝鲜半岛 <sub>korea.xml</sub>（2）
 
-- 【印度】[石油与黄金进口激增，印度11月贸易逆差创纪录新高](https://wallstreetcn.com/articles/3788059) — 12-14 21:10 · 华尔街见闻
-
-### 日本 <sub>japan.xml</sub>（1）
-
-- 【日本政坛】[高市贴了美国冷屁股，日媒哑巴了](http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E9%AB%98%E5%B8%82%E8%B4%B4%E4%BA%86%E7%BE%8E%E5%9B%BD%E5%86%B7%E5%B1%81%E8%82%A1%EF%BC%8C%E6%97%A5%E5%AA%92%E5%93%91%E5%B7%B4%E4%BA%86) — 12-14 15:38 · 环球时报
-
-### 朝鲜半岛 <sub>korea.xml</sub>（1）
-
-- 【韩国】[狂抛超60万亿韩元！外资大撤退，韩国“存储双雄”丢掉半壁江山](https://wallstreetcn.com/articles/3788025) — 12-14 13:49 · 华尔街见闻
-
-## 国际新闻
-
-### 北约与欧洲安全 <sub>u5317-u7ea6-u4e0e-u.xml</sub>（1）
-
-- 【暴雨难挡军迷热情】[暴雨难挡军迷热情｜兵器馆、海军舰艇成珠海航展热门打卡点](http://www.infzm.com/contents/347156) — 12-14 19:25 · 南方周末
+- 【韩国】[韩国“AI for All”服务正式上线，全民免费使用](https://wallstreetcn.com/articles/3788147) — 12-15 16:37 · 华尔街见闻
+- 【韩国】[时隔13年！韩国央行重启实物黄金采购，买入350公斤国产黄金](https://wallstreetcn.com/articles/3788124) — 12-15 13:38 · 华尔街见闻
 
 ## 中国
 
-### 中国经济与产业 <sub>china-economy.xml</sub>（9）
+### 中美博弈 <sub>china-us-relations.xml</sub>（7）
 
-- 【延迟IPO与巨额】[延迟IPO与巨额资金缺口，Nscale能否等来“英伟达银行”再次出手](https://wallstreetcn.com/articles/3788054) — 12-14 20:16 · 华尔街见闻
-- 【国产消费】[谁在为AI买单？用量暴增89%账单几乎没动，Citadel Securities称更像竞争降价而非需求撤退](https://wallstreetcn.com/articles/3788035) — 12-14 14:49 · 华尔街见闻
-- 【车百会理事长张永】[车百会理事长张永伟：L3/L4若接不上消费换代，不少车企或出局](https://wallstreetcn.com/articles/3788033) — 12-14 14:41 · 华尔街见闻
-- 【江苏一阿姨在咖啡】[江苏一阿姨在咖啡店没有消费长时间占座休息，起身时被同伴椅子绊倒，向咖啡店索赔15万元，法院驳回：相应损害系自身疏忽所致，被告不承担](http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E6%B1%9F%E8%8B%8F%E4%B8%80%E9%98%BF%E5%A7%A8%E5%9C%A8%E5%92%96%E5%95%A1%E5%BA%97%E6%B2%A1%E6%9C%89%E6%B6%88%E8%B4%B9%E9%95%BF%E6%97%B6%E9%97%B4%E5%8D%A0%E5%BA%A7%E4%BC%91%E6%81%AF%EF%BC%8C%E8%B5%B7%E8%BA%AB%E6%97%B6%E8%A2%AB%E5%90%8C%E4%BC%B4%E6%A4%85%E5%AD%90%E7%BB%8A%E5%80%92%EF%BC%8C%E5%90%91%E5%92%96%E5%95%A1%E5%BA%97%E7%B4%A2%E8%B5%9415%E4%B8%87%E5%85%83%EF%BC%8C%E6%B3%95%E9%99%A2%E9%A9%B3%E5%9B%9E%EF%BC%9A%E7%9B%B8%E5%BA%94%E6%8D%9F%E5%AE%B3%E7%B3%BB%E8%87%AA%E8%BA%AB%E7%96%8F%E5%BF%BD%E6%89%80%E8%87%B4%EF%BC%8C%E8%A2%AB%E5%91%8A%E4%B8%8D%E6%89%BF%E6%8B%85) — 12-14 14:36 · 环球时报
-- 【日本政坛】[日本制造业景气“爆表”，央行近40年首次“年内三度加息”稳了？](https://wallstreetcn.com/articles/3788008) — 12-14 10:51 · 华尔街见闻
-- 【震荡市中的“避风】[震荡市中的“避风港”！高盛：中资银行股明年将继续跑赢大盘，预期总回报率上看8%](https://wallstreetcn.com/articles/3788007) — 12-14 10:47 · 华尔街见闻
-- 【最新周刊导播｜金】[最新周刊导播｜金融黑客风暴、希腊清欠、算力投资变局](https://lingowhale.com/reader/web/6b1fcb66bdc108387313689e?channel_id=67cc08a59a4297b6148b2f44) — 12-14 09:53 · 财新
-- 【“长钱、短钱都往】[“长钱、短钱都往科技领域跑，这很容易滋生标签化”｜2026新金融大会](http://www.infzm.com/contents/347189) — 12-14 08:55 · 南方周末
-- 【最新封面报道｜金】[最新封面报道｜金融黑客风暴 银行如何应对AI攻击](https://lingowhale.com/reader/web/6b1f6e685ccae778f34916cf?channel_id=67cc08a59a4297b6148b2f44) — 12-14 04:14 · 财新
+- 【AI芯片融资狂飙】[AI芯片融资狂飙至2320亿美元，华尔街预计明年还将大幅扩张](https://wallstreetcn.com/articles/3788168) — 12-15 21:16 · 华尔街见闻
+- 【Meta】[英伟达大幅延长账期：亚马逊获364天AI芯片付款期限，Meta获90天](https://wallstreetcn.com/articles/3788123) — 12-15 13:35 · 华尔街见闻
+- 【德银：AI瓶颈或】[德银：AI瓶颈或从芯片转向数据中心，2029年起美国容量或跟不上芯片存量](https://wallstreetcn.com/articles/3788113) — 12-15 11:51 · 华尔街见闻
+- 【关税与贸易】[美越达成历史性贸易协定：越南取消美国几乎全部关税，并采购190亿美元商品](https://wallstreetcn.com/articles/3788096) — 12-15 08:23 · 华尔街见闻
+- 【黄金】[芯片股领跌拖累美股，标普、道指跌入调整区间，英伟达创年内新低，美债走强，黄金下跌](https://wallstreetcn.com/articles/3788013) — 12-15 07:05 · 华尔街见闻
+- 【英伟达】[黄仁勋G20晚宴行程一波三折：从未列入宾客名单、据悉受邀但不出席，到最新消息称将赴宴](https://wallstreetcn.com/articles/3788078) — 12-15 05:50 · 华尔街见闻
+- 【迈阿密G20促成】[迈阿密G20促成中美元首年内四度会面](https://lingowhale.com/reader/web/6b20c5aa210722d81814c51f?channel_id=67cc08a59a4297b6148b2f44) — 12-15 04:20 · 财新
 
-### 中国 · 其他 <sub>china-misc.xml</sub>（4）
+### 中国 · 其他 <sub>china-misc.xml</sub>（7）
 
-- 【创业板冲高回落涨】[创业板冲高回落涨0.25%，千亿汽车龙头涨停，千元股只剩茅台，恒科指涨超2%，智谱大涨近9%](https://wallstreetcn.com/articles/3788006) — 12-14 16:23 · 华尔街见闻
-- 【豆包手机下线核心】[豆包手机下线核心功能，AI接管手机遭遇现实阻力](https://wallstreetcn.com/articles/3788038) — 12-14 15:30 · 华尔街见闻
-- 【微信官宣新功能，】[微信官宣新功能，覆盖171个城市或地区](http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E5%BE%AE%E4%BF%A1%E5%AE%98%E5%AE%A3%E6%96%B0%E5%8A%9F%E8%83%BD%EF%BC%8C%E8%A6%86%E7%9B%96171%E4%B8%AA%E5%9F%8E%E5%B8%82%E6%88%96%E5%9C%B0%E5%8C%BA) — 12-14 14:05 · 环球时报
-- 【欧盟中国商会：欧】[欧盟中国商会：欧营商环境政治化加剧](https://lingowhale.com/reader/web/6b1f700684de7a13e194c5b1?channel_id=67cc08a59a4297b6148b2f44) — 12-14 04:14 · 财新
+- 【余承东再为“含华】[余承东再为“含华量”定调，问界新M7较预售降2万](https://wallstreetcn.com/articles/3788163) — 12-15 19:55 · 华尔街见闻
+- 【苹果】[Apple智能首批功能在中国正式推出，部分体验接入千问，暂不含Siri AI](https://wallstreetcn.com/articles/3788127) — 12-15 16:37 · 华尔街见闻
+- 【家委会计划花47】[家委会计划花4716元给老师买礼物：送男老师名牌剃须刀，女老师蓝牙耳机；学校：已叫停，成都青羊区教育局：正跟进处理](http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E5%AE%B6%E5%A7%94%E4%BC%9A%E8%AE%A1%E5%88%92%E8%8A%B14716%E5%85%83%E7%BB%99%E8%80%81%E5%B8%88%E4%B9%B0%E7%A4%BC%E7%89%A9%EF%BC%9A%E9%80%81%E7%94%B7%E8%80%81%E5%B8%88%E5%90%8D%E7%89%8C%E5%89%83%E9%A1%BB%E5%88%80%EF%BC%8C%E5%A5%B3%E8%80%81%E5%B8%88%E8%93%9D%E7%89%99%E8%80%B3%E6%9C%BA%EF%BC%9B%E5%AD%A6%E6%A0%A1%EF%BC%9A%E5%B7%B2%E5%8F%AB%E5%81%9C%EF%BC%8C%E6%88%90%E9%83%BD%E9%9D%92%E7%BE%8A%E5%8C%BA%E6%95%99%E8%82%B2%E5%B1%80%EF%BC%9A%E6%AD%A3%E8%B7%9F%E8%BF%9B%E5%A4%84%E7%90%86) — 12-15 15:00 · 环球时报
+- 【8年累亏超34亿】[8年累亏超34亿元，Tims天好中国启动战略评估](https://wallstreetcn.com/articles/3788125) — 12-15 13:26 · 华尔街见闻
+- 【中国1-11月份】[中国1-11月份城镇固定资产投资下降8.9%，信息服务业增长19.9%](https://wallstreetcn.com/articles/3788111) — 12-15 10:12 · 华尔街见闻
+- 【中国1-11月房】[中国1-11月房地产开发投资同比下降22.1%，新建商品房销售额同比下降14.7%](https://wallstreetcn.com/articles/3788110) — 12-15 10:01 · 华尔街见闻
+- 【投入逾34亿、拿】[投入逾34亿、拿地八年未开发 “中国证券大厦”六大“国”字头股东撤退](https://lingowhale.com/reader/web/6b20c58a5ccae778f34e6012?channel_id=67cc08a59a4297b6148b2f44) — 12-15 04:20 · 财新
 
-### 西藏地震 <sub>tibet-quake.xml</sub>（4）
+### 中国经济与产业 <sub>china-economy.xml</sub>（6）
 
-- 【西藏地震】[冬季地震避险指南，请转发扩散！](http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E6%96%B0%E9%97%BB+%E5%86%AC%E5%AD%A3%E5%9C%B0%E9%9C%87%E9%81%BF%E9%99%A9%E6%8C%87%E5%8D%97%EF%BC%8C%E8%AF%B7%E8%BD%AC%E5%8F%91%E6%89%A9%E6%95%A3%EF%BC%81) — 12-14 13:51 · 央视新闻
-- 【西藏地震】[甘肃会宁地震已致61人遇难、百余人受伤](http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E6%96%B0%E9%97%BB+%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B461%E4%BA%BA%E9%81%87%E9%9A%BE%E3%80%81%E7%99%BE%E4%BD%99%E4%BA%BA%E5%8F%97%E4%BC%A4) — 12-14 13:14 · 央视新闻
-- 【西藏地震】[甘肃会宁地震已致甘肃37人遇难 宁夏2人遇难](http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E6%96%B0%E9%97%BB+%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B4%E7%94%98%E8%82%8337%E4%BA%BA%E9%81%87%E9%9A%BE%20%E5%AE%81%E5%A4%8F2%E4%BA%BA%E9%81%87%E9%9A%BE) — 12-14 10:29 · 央视新闻
-- 【西藏地震】[甘肃会宁发生5.8级地震 已致61人遇难](https://lingowhale.com/reader/web/6b1fc83454dc1022cd248e94?channel_id=67cc08a59a4297b6148b2f44) — 12-14 09:53 · 财新
+- 【银行年终奖营销变】[银行年终奖营销变阵：告别“收益率大战”，拥抱“分层配置”](https://wallstreetcn.com/articles/3788153) — 12-15 17:40 · 华尔街见闻
+- 【中国11月社零同】[中国11月社零同比增0.5%，线上及服务消费持续发力，汽车仍是最大拖累](https://wallstreetcn.com/articles/3788108) — 12-15 10:39 · 华尔街见闻
+- 【中国11月规模以】[中国11月规模以上工业增加值同比 4.6%，装备制造业贡献突出](https://wallstreetcn.com/articles/3788109) — 12-15 10:28 · 华尔街见闻
+- 【出口与制造】[美国新增量子及半导体领域四类物项出口管制](https://lingowhale.com/reader/web/6b21225684de7a13e19bb613?channel_id=67cc08a59a4297b6148b2f44) — 12-15 10:19 · 财新
+- 【消费税改革，小汽】[消费税改革，小汽车等征收环节后移至零售端](https://lingowhale.com/reader/web/6b20d0ed54dc1022cd2879c6?channel_id=67cc08a59a4297b6148b2f44) — 12-15 04:52 · 财新
+- 【小汽车等五类消费】[小汽车等五类消费税征收环节后移至零售](https://lingowhale.com/reader/web/6b20c5b0222e0969e40423b9?channel_id=67cc08a59a4297b6148b2f44) — 12-15 04:20 · 财新
 
-### 中美博弈 <sub>china-us-relations.xml</sub>（3）
+### 社会案件与法治 <sub>china-crime-law.xml</sub>（2）
 
-- 【华为云胡玉海：单】[华为云胡玉海：单一智驾任务已需五六千卡，千卡40天零故障成新门槛](https://wallstreetcn.com/articles/3788063) — 12-14 21:32 · 华尔街见闻
-- 【DeepSeek】[英伟达与昇腾950DT GPU联合训练，DeepSeek V4.1 Flash迭代至最新版本](https://wallstreetcn.com/articles/3788055) — 12-14 20:27 · 华尔街见闻
-- 【Anthropi】[硅谷“AI末日邪教”、扳倒黄仁勋的幕后黑手、Anthropic创始金主——“有效利他主义”](https://wallstreetcn.com/articles/3788002) — 12-14 10:47 · 华尔街见闻
+- 【股价暴跌至201】[股价暴跌至2010年水平，下一个坠落的运动大牌会是安德玛吗？](https://wallstreetcn.com/articles/3788095) — 12-15 08:12 · 华尔街见闻
+- 【离婚之后，户口难】[离婚之后，户口难离](http://www.infzm.com/contents/347193) — 12-15 04:55 · 南方周末
 
 ### 中国 · 内政与外交 <sub>china-politics.xml</sub>（2）
 
-- 【1980年代以来】[1980年代以来最强逼空，LME紧急出台新规，平抑铝市波动](https://wallstreetcn.com/articles/3788057) — 12-14 21:14 · 华尔街见闻
-- 【梁杰财纪念集会在】[梁杰财纪念集会在全美40余州举行](https://lingowhale.com/reader/web/6b1f6e8069ebdd85328b8c09?channel_id=67cc08a59a4297b6148b2f44) — 12-14 04:14 · 财新
+- 【特别呈现 | ‌】[特别呈现 | ‌Humansa：体检之后，谁来管日常？ 香港健康管理的下一步](https://lingowhale.com/reader/web/6b20d18ebdc10838731745bb?channel_id=67cc08a59a4297b6148b2f44) — 12-15 04:20 · 财新
+- 【59岁晋升正部级】[59岁晋升正部级 四川省委副书记于立军任全国工商联党组书记](https://lingowhale.com/reader/web/6b20c6575ccae778f34e6440?channel_id=67cc08a59a4297b6148b2f44) — 12-15 04:20 · 财新
 
-### 人物与暖新闻 <sub>china-people.xml</sub>（1）
+### 周边与两岸 <sub>taiwan-strait.xml</sub>（1）
 
-- 【两部门：紧急拨付】[两部门：紧急拨付1.4亿元中央自然灾害救灾资金](http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E6%96%B0%E9%97%BB+%E4%B8%A4%E9%83%A8%E9%97%A8%EF%BC%9A%E7%B4%A7%E6%80%A5%E6%8B%A8%E4%BB%981.4%E4%BA%BF%E5%85%83%E4%B8%AD%E5%A4%AE%E8%87%AA%E7%84%B6%E7%81%BE%E5%AE%B3%E6%95%91%E7%81%BE%E8%B5%84%E9%87%91) — 12-14 12:44 · 央视新闻
-
-### 社会案件与法治 <sub>china-crime-law.xml</sub>（1）
-
-- 【摩托罗拉追索赔偿】[摩托罗拉追索赔偿 海能达被判被判赔逾9000万美元](https://lingowhale.com/reader/web/6b1faaa1bdc108387312cacf?channel_id=67cc08a59a4297b6148b2f44) — 12-14 04:14 · 财新
+- 【台海】[国防部：强大的祖国和人民军队才是台湾最坚实的靠山](http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E6%96%B0%E9%97%BB+%E5%9B%BD%E9%98%B2%E9%83%A8%EF%BC%9A%E5%BC%BA%E5%A4%A7%E7%9A%84%E7%A5%96%E5%9B%BD%E5%92%8C%E4%BA%BA%E6%B0%91%E5%86%9B%E9%98%9F%E6%89%8D%E6%98%AF%E5%8F%B0%E6%B9%BE%E6%9C%80%E5%9D%9A%E5%AE%9E%E7%9A%84%E9%9D%A0%E5%B1%B1) — 12-15 16:03 · 央视新闻
 
 ## 科技 · AI
 
-### AI 行业与科技公司 <sub>tech-ai.xml</sub>（10）
+### AI 行业与科技公司 <sub>tech-ai.xml</sub>（16）
 
-- 【AI全面崩盘、主】[AI全面崩盘、主权债危机、网络攻击风暴…一文盘点2027年十大潜在“黑天鹅”](https://wallstreetcn.com/articles/3788045) — 12-14 17:03 · 华尔街见闻
-- 【机器人】[高盛专家会：人形机器人2027年出货有望翻倍至20万台，触觉数据将是最稀缺资源](https://wallstreetcn.com/articles/3788034) — 12-14 16:27 · 华尔街见闻
-- 【Anthropi】[Anthropic CEO称公司没有危险到不应发布的模型，并认为AI灭绝人类概率远低于10%](https://wallstreetcn.com/articles/3788021) — 12-14 16:26 · 华尔街见闻
-- 【Anthropi】[GPT-6.3 Astra“炸场”、3.03亿股限售股解禁在即！Anthropic夜盘下跌约4%](https://wallstreetcn.com/articles/3788036) — 12-14 15:29 · 华尔街见闻
-- 【OpenAI】[港股物理AI概念走强，OpenAI新模型强化机器人推理能力](https://wallstreetcn.com/articles/3788037) — 12-14 15:19 · 华尔街见闻
-- 【阅文加速向AI-】[阅文加速向AI-native转型：汇报关系原则上不超过三层](https://wallstreetcn.com/articles/3788020) — 12-14 12:32 · 华尔街见闻
-- 【机器人】[贾跃亭放弃造车、转战机器人！法拉第未来宣布业务大转向，12年已烧掉40亿美元](https://wallstreetcn.com/articles/3788009) — 12-14 10:51 · 华尔街见闻
-- 【报告称未来五年A】[报告称未来五年AI净增岗位仅约40万个](https://lingowhale.com/reader/web/6b1fcaef2d01ea5c1ec020a8?channel_id=67cc08a59a4297b6148b2f44) — 12-14 09:53 · 财新
-- 【“绞杀”开源模型】[“绞杀”开源模型？微软总裁呼吁美国新一届国会“加速AI监管立法”](https://wallstreetcn.com/articles/3787999) — 12-14 09:35 · 华尔街见闻
-- 【万斯警告企业：A】[万斯警告企业：AI生产率爆发若不伴随工资上涨，美国民众将会“很愤怒”](https://wallstreetcn.com/articles/3788001) — 12-14 09:09 · 华尔街见闻
+- 【AI设计生发药早】[AI设计生发药早期试验初显成效，Absci盘前一度涨90%](https://wallstreetcn.com/articles/3788169) — 12-15 21:29 · 华尔街见闻
+- 【股市波动】[美银基金经理调查：无视AI风险， 投资者12月继续增持股市，做多美元重登最拥挤交易](https://wallstreetcn.com/articles/3788155) — 12-15 18:00 · 华尔街见闻
+- 【银行业】[铜价跌至一年新低：AI支出疑虑与美联储加息预期双重施压](https://wallstreetcn.com/articles/3788152) — 12-15 17:37 · 华尔街见闻
+- 【机器人】[创业板探底回升午后翻红，科创50逆势上涨，半导体、机器人拉升，恒科指跌超1%，MiniMax午后跳水大跌12%](https://wallstreetcn.com/articles/3788107) — 12-15 16:34 · 华尔街见闻
+- 【Anthropi】[英伟达延长账期、恢复担保，Anthropic补贴利息…AI央行开始“降准降息”？](https://wallstreetcn.com/articles/3788133) — 12-15 15:11 · 华尔街见闻
+- 【“法律AI新贵”】[“法律AI新贵”Harvey CEO：目标是所有“高价值专业与知识工作”，“最终需要人类签字”构成护城河](https://wallstreetcn.com/articles/3788129) — 12-15 14:26 · 华尔街见闻
+- 【机器人】[从人类示范到人机共驾，行元要把机器人带进上百种工作场景](https://wallstreetcn.com/articles/3788121) — 12-15 14:23 · 华尔街见闻
+- 【Cloudfla】[Cloudflare与一家未具名美国AI公司签超86亿美元协议，提供CPU算力](https://wallstreetcn.com/articles/3788115) — 12-15 11:51 · 华尔街见闻
+- 【2027，幻灭的】[2027，幻灭的AI？](https://wallstreetcn.com/articles/3788117) — 12-15 11:50 · 华尔街见闻
+- 【Anthropi】[华尔街Anthropic首批覆盖报告发布！“近乎无限增长、迈向奇点首选”，投行夸得要词穷了](https://wallstreetcn.com/articles/3788112) — 12-15 11:35 · 华尔街见闻
+- 【马斯克】[500亿、6GW！选址亚利桑那沙漠，马斯克的顶尖算力集群Colossus 3获批](https://wallstreetcn.com/articles/3788099) — 12-15 10:49 · 华尔街见闻
+- 【企业陆续新设“A】[企业陆续新设“AI岗” 替代效应如何落地？](https://lingowhale.com/reader/web/6b211aa284de7a13e19b8b72?channel_id=67cc08a59a4297b6148b2f44) — 12-15 10:19 · 财新
+- 【高盛揭露美股回调】[高盛揭露美股回调真相：AI股票独自下跌，其他股票反而上涨3%](https://wallstreetcn.com/articles/3788102) — 12-15 09:53 · 华尔街见闻
+- 【OpenAI】[OpenAI凌晨炸场推出Skydive：AI以26倍人类手速接管电脑！键鼠时代要终结了？](https://wallstreetcn.com/articles/3788088) — 12-15 08:55 · 华尔街见闻
+- 【OpenAI】[甲骨文电话会： 提前交付OpenAI超级数据中心，预计2028财年下半年现金流转正](https://wallstreetcn.com/articles/3788094) — 12-15 08:25 · 华尔街见闻
+- 【OpenAI】[谷歌免费推出Gemini智能体，正面迎战Meta和OpenAI，瞄准下一个数十亿用户](https://wallstreetcn.com/articles/3788072) — 12-15 05:11 · 华尔街见闻
 
 ## 财经 · 商业
 
-### 企业与商业 <sub>business.xml</sub>（1）
+### 全球宏观经济 <sub>global-macro.xml</sub>（3）
 
-- 【并购两大美容品牌】[并购两大美容品牌后，美丽田园试探更轻的扩张模式](https://wallstreetcn.com/articles/3788026) — 12-14 13:31 · 华尔街见闻
+- 【银行业】[大摩Wilson：美联储鹰派立场见顶，美股第二次抄底机会来了](https://wallstreetcn.com/articles/3788139) — 12-15 15:25 · 华尔街见闻
+- 【油价】[甲骨文财报提振，美股期指集体拉升，金银油价上涨，美元指数站上106关口，比特币击穿4.5万美元](https://wallstreetcn.com/articles/3788130) — 12-15 14:25 · 华尔街见闻
+- 【银行业】[美元站上106关口创21个月新高！市场观望欧日英央行决议](https://wallstreetcn.com/articles/3788128) — 12-15 14:07 · 华尔街见闻
 
-### 全球宏观经济 <sub>global-macro.xml</sub>（1）
+### 企业与商业 <sub>business.xml</sub>（2）
 
-- 【银行业】[精准预测沃什“言行”，Citadel证券预言：美联储不会对美股“视而不见”，明年3月后停止加息](https://wallstreetcn.com/articles/3787995) — 12-14 11:02 · 华尔街见闻
+- 【巴菲特巨额遗嘱细】[巴菲特巨额遗嘱细节披露：给妻子1亿美元，每名子女2000万美元，公司总部符合条件的员工每人至少10万美元，桥牌搭档可以用信托基金](http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%B7%A8%E9%A2%9D%E9%81%97%E5%98%B1%E7%BB%86%E8%8A%82%E6%8A%AB%E9%9C%B2%EF%BC%9A%E7%BB%99%E5%A6%BB%E5%AD%901%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%AF%8F%E5%90%8D%E5%AD%90%E5%A5%B32000%E4%B8%87%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%AC%E5%8F%B8%E6%80%BB%E9%83%A8%E7%AC%A6%E5%90%88%E6%9D%A1%E4%BB%B6%E7%9A%84%E5%91%98%E5%B7%A5%E6%AF%8F%E4%BA%BA%E8%87%B3%E5%B0%9110%E4%B8%87%E7%BE%8E%E5%85%83%EF%BC%8C%E6%A1%A5%E7%89%8C%E6%90%AD%E6%A1%A3%E5%8F%AF%E4%BB%A5%E7%94%A8%E4%BF%A1%E6%89%98%E5%9F%BA%E9%87%91) — 12-15 15:00 · 环球时报
+- 【1.34亿美元！】[1.34亿美元！独家护航410亿并购，高盛拿下华尔街史上最高并购顾问费](https://wallstreetcn.com/articles/3788100) — 12-15 08:52 · 华尔街见闻
+
+## 社会 · 环境
+
+### 教育 <sub>u6559-u80b2.xml</sub>（1）
+
+- 【“师生互扇”之后】[“师生互扇”之后：学生课堂违纪，老师该怎么管？](http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E6%96%B0%E9%97%BB+%E2%80%9C%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E2%80%9D%E4%B9%8B%E5%90%8E%EF%BC%9A%E5%AD%A6%E7%94%9F%E8%AF%BE%E5%A0%82%E8%BF%9D%E7%BA%AA%EF%BC%8C%E8%80%81%E5%B8%88%E8%AF%A5%E6%80%8E%E4%B9%88%E7%AE%A1%EF%BC%9F) — 12-15 13:54 · 央视新闻
+
+### 气候 · 能源 · 环境 <sub>climate-energy.xml</sub>（1）
+
+- 【暴雪、大暴雪来了】[暴雪、大暴雪来了！](http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E6%9A%B4%E9%9B%AA%E3%80%81%E5%A4%A7%E6%9A%B4%E9%9B%AA%E6%9D%A5%E4%BA%86%EF%BC%81) — 12-15 12:35 · 环球时报
 
 ## 文化 · 体育
 
 ### 体育 <sub>sports.xml</sub>（3）
 
-- 【从发布到接入只要】[从发布到接入只要一天，大模型“首发”竞赛里谁在给Agent验收](https://wallstreetcn.com/articles/3788050) — 12-14 18:37 · 华尔街见闻
-- 【股市波动】[全球股市情绪谨慎，美股盘前存储板块多数下跌，日韩股市收涨，布油上涨1%，现货黄金小幅下跌](https://wallstreetcn.com/articles/3788013) — 12-14 14:41 · 华尔街见闻
-- 【AI加剧作弊风险】[AI加剧作弊风险 全球考场上演攻防战](https://lingowhale.com/reader/web/6b1f6e82222e0969e4fedb44?channel_id=67cc08a59a4297b6148b2f44) — 12-14 04:14 · 财新
+- 【“中国创造”，如】[“中国创造”，如何解答婴童护肤这道“全球考题”](http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E2%80%9C%E4%B8%AD%E5%9B%BD%E5%88%9B%E9%80%A0%E2%80%9D%EF%BC%8C%E5%A6%82%E4%BD%95%E8%A7%A3%E7%AD%94%E5%A9%B4%E7%AB%A5%E6%8A%A4%E8%82%A4%E8%BF%99%E9%81%93%E2%80%9C%E5%85%A8%E7%90%83%E8%80%83%E9%A2%98%E2%80%9D) — 12-15 13:43 · 环球时报
+- 【麦理浩径的雨，一】[麦理浩径的雨，一场山地越野赛，与蚂蚁的具身智能](https://wallstreetcn.com/articles/3788120) — 12-15 11:51 · 华尔街见闻
+- 【全球抗疟十年 疾】[全球抗疟十年 疾病负担为何不降反升？](https://lingowhale.com/reader/web/6b20d0e8bdc10838731741f9?channel_id=67cc08a59a4297b6148b2f44) — 12-15 04:20 · 财新
+
+### 音乐 · 图书 · 艺术 <sub>culture-music-arts.xml</sub>（1）
+
+- 【谷歌】[Gemini个人Agent：性能表现不如Muse，但谷歌有“秘密武器”](https://wallstreetcn.com/articles/3788119) — 12-15 12:10 · 华尔街见闻
 
 ## 未分组
 
-### 速览与杂项 <sub>briefing.xml</sub>（21）
+### 速览与杂项 <sub>briefing.xml</sub>（22）
 
-- 【规模红利收窄，储】[规模红利收窄，储能闯入千吉瓦时分化局](https://wallstreetcn.com/articles/3788062) — 12-14 21:29 · 华尔街见闻
-- 【美股重演2018】[美股重演2018年圣诞崩盘？这次市场手里却多了一张反弹底牌](https://wallstreetcn.com/articles/3788060) — 12-14 21:14 · 华尔街见闻
-- 【2027见闻历，】[2027见闻历，财经人的桌面必备“神历”](https://wallstreetcn.com/articles/3782813) — 12-14 20:50 · 华尔街见闻
-- 【华尔街策略师的"】[华尔街策略师的"艰难一年"：反复翻多翻空，市场依然不买账](https://wallstreetcn.com/articles/3788052) — 12-14 20:06 · 华尔街见闻
-- 【沈大园的2026】[沈大园的2026书单](http://www.infzm.com/contents/347221) — 12-14 19:25 · 南方周末
-- 【adidas旗下】[adidas旗下Y-3天猫旗舰店关闭，区域代理商陆续退出](https://wallstreetcn.com/articles/3788049) — 12-14 17:51 · 华尔街见闻
-- 【英伟达GPU“只】[英伟达GPU“只租不卖”，下财年收入或将大幅缩水246亿美元](https://wallstreetcn.com/articles/3788039) — 12-14 15:58 · 华尔街见闻
-- 【韩股从高点暴跌4】[韩股从高点暴跌44%，李在明喊话：现在是最便宜的买点](https://wallstreetcn.com/articles/3788031) — 12-14 15:52 · 华尔街见闻
-- 【上周美股遭遇一年】[上周美股遭遇一年多来最广泛抛售，高盛交易台的电话却没响：客户累了，没人愿意下场](https://wallstreetcn.com/articles/3788028) — 12-14 14:36 · 华尔街见闻
-- 【41.74亿元海】[41.74亿元海外补贴到账，长城汽车涨停](https://wallstreetcn.com/articles/3788030) — 12-14 14:02 · 华尔街见闻
-- 【搪胶毛绒之后，名】[搪胶毛绒之后，名创优品带着「YOYO」瞄向数字互动](https://wallstreetcn.com/articles/3788019) — 12-14 12:28 · 华尔街见闻
-- 【新规落地半月，为】[新规落地半月，为什么我家电视开机还有广告？](http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E6%96%B0%E9%97%BB+%E6%96%B0%E8%A7%84%E8%90%BD%E5%9C%B0%E5%8D%8A%E6%9C%88%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E5%AE%B6%E7%94%B5%E8%A7%86%E5%BC%80%E6%9C%BA%E8%BF%98%E6%9C%89%E5%B9%BF%E5%91%8A%EF%BC%9F) — 12-14 11:23 · 央视新闻
-- 【贾跃亭不造车了】[贾跃亭不造车了](https://wallstreetcn.com/articles/3788012) — 12-14 11:09 · 华尔街见闻
-- 【半年四轮融资，百】[半年四轮融资，百曜科技启动虚拟细胞“登月计划”](https://wallstreetcn.com/articles/3788010) — 12-14 11:05 · 华尔街见闻
-- 【两名中科院院士被】[两名中科院院士被官网“除名” 一人与落马处长有交集](https://lingowhale.com/reader/web/6b1fcfb684de7a13e19676ad?channel_id=67cc08a59a4297b6148b2f44) — 12-14 09:53 · 财新
-- 【特别呈现 | 存】[特别呈现 | 存量竞争时代，全季大观和酒店增长的新解法](https://lingowhale.com/reader/web/6b1fcc3b84de7a13e1966589?channel_id=67cc08a59a4297b6148b2f44) — 12-14 09:53 · 财新
-- 【圣诞前会跌破11】[圣诞前会跌破11月低点？纳斯达克再现危险信号，只在四轮熊市见过](https://wallstreetcn.com/articles/3788003) — 12-14 09:47 · 华尔街见闻
-- 【择偶看脸，我们究】[择偶看脸，我们究竟在看什么？](http://www.infzm.com/contents/347080) — 12-14 08:55 · 南方周末
-- 【哈尔滨濒死病猪屠】[哈尔滨濒死病猪屠宰后流入市场，监管防线为何失守？](http://www.infzm.com/contents/347207) — 12-14 08:55 · 南方周末
-- 【华尔街见闻早餐F】[华尔街见闻早餐FM-Radio | 2026年12月14日](https://wallstreetcn.com/articles/3787950) — 12-14 07:07 · 华尔街见闻
-- 【原研集采药将定额】[原研集采药将定额报销 患者用原研药需自付差价](https://lingowhale.com/reader/web/6b1f6e5654dc1022cd22fa28?channel_id=67cc08a59a4297b6148b2f44) — 12-14 04:14 · 财新
+- 【美股会重演201】[美股会重演2018年圣诞暴跌吗？科技股仓位降至历史第2百分位，空头须防年末逼空](https://wallstreetcn.com/articles/3788166) — 12-15 21:16 · 华尔街见闻
+- 【“趁市场恐慌抄底】[“趁市场恐慌抄底”！大空头Burry再度看多港股](https://wallstreetcn.com/articles/3788167) — 12-15 21:03 · 华尔街见闻
+- 【拟募资80亿，长】[拟募资80亿，长安想造自己的“引望”](https://wallstreetcn.com/articles/3788164) — 12-15 19:59 · 华尔街见闻
+- 【做多利率债已成“】[做多利率债已成“一致预期”！10年期国债收益率跌破1.5%](https://wallstreetcn.com/articles/3788162) — 12-15 19:42 · 华尔街见闻
+- 【高盛下调美国20】[高盛下调美国2027年增长预测，衰退概率升至20%](https://wallstreetcn.com/articles/3788143) — 12-15 18:34 · 华尔街见闻
+- 【渐冻症创新疗法3】[渐冻症创新疗法3期结果积极，“多线并进”寻突破](http://www.infzm.com/contents/347239) — 12-15 18:25 · 南方周末
+- 【巴菲特最后一封信】[巴菲特最后一封信，与一个时代的散场](http://www.infzm.com/contents/347255) — 12-15 18:25 · 南方周末
+- 【2027见闻历，】[2027见闻历，财经人的桌面必备“神历”](https://wallstreetcn.com/articles/3782813) — 12-15 16:34 · 华尔街见闻
+- 【红果上线“果条”】[红果上线“果条”，开始向短剧制作方卖流量](https://wallstreetcn.com/articles/3788134) — 12-15 15:10 · 华尔街见闻
+- 【被问及是否引进歼】[被问及是否引进歼-35，巴防长：“它肯定会来，为什么不会来？任何人都不该对此抱有怀疑”](http://weixin.sogou.com/weixin?type=2&query=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5+%E8%A2%AB%E9%97%AE%E5%8F%8A%E6%98%AF%E5%90%A6%E5%BC%95%E8%BF%9B%E6%AD%BC-35%EF%BC%8C%E5%B7%B4%E9%98%B2%E9%95%BF%EF%BC%9A%E2%80%9C%E5%AE%83%E8%82%AF%E5%AE%9A%E4%BC%9A%E6%9D%A5%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E4%BC%9A%E6%9D%A5%EF%BC%9F%E4%BB%BB%E4%BD%95%E4%BA%BA%E9%83%BD%E4%B8%8D%E8%AF%A5%E5%AF%B9%E6%AD%A4%E6%8A%B1%E6%9C%89%E6%80%80%E7%96%91%E2%80%9D) — 12-15 13:43 · 环球时报
+- 【会宁震后第一夜，】[会宁震后第一夜，受灾群众安置情况如何？总台记者探访](http://weixin.sogou.com/weixin?type=2&query=%E5%A4%AE%E8%A7%86%E6%96%B0%E9%97%BB+%E4%BC%9A%E5%AE%81%E9%9C%87%E5%90%8E%E7%AC%AC%E4%B8%80%E5%A4%9C%EF%BC%8C%E5%8F%97%E7%81%BE%E7%BE%A4%E4%BC%97%E5%AE%89%E7%BD%AE%E6%83%85%E5%86%B5%E5%A6%82%E4%BD%95%EF%BC%9F%E6%80%BB%E5%8F%B0%E8%AE%B0%E8%80%85%E6%8E%A2%E8%AE%BF) — 12-15 12:44 · 央视新闻
+- 【ETF 热度持续】[ETF 热度持续走高，年末一批行业主题指数产品集中推出](https://wallstreetcn.com/articles/3788118) — 12-15 11:28 · 华尔街见闻
+- 【6.3Astra】[6.3Astra如何冲击腾讯的游戏机器](https://wallstreetcn.com/articles/3788116) — 12-15 11:18 · 华尔街见闻
+- 【比2006年楼市】[比2006年楼市崩盘时还惨，美国炒房客三季度回报跌到25年来最低，毛利已不够付翻修钱](https://wallstreetcn.com/articles/3788106) — 12-15 10:51 · 华尔街见闻
+- 【中央财办：房地产】[中央财办：房地产新模式制度文件已全部出齐](https://lingowhale.com/reader/web/6b2119855ccae778f34fdc53?channel_id=67cc08a59a4297b6148b2f44) — 12-15 10:19 · 财新
+- 【巴菲特遗嘱公布：】[巴菲特遗嘱公布：伯克希尔总部员工每人10万美元，助理300万美元，最爱的美女主播也有份](https://wallstreetcn.com/articles/3788101) — 12-15 09:09 · 华尔街见闻
+- 【华尔街见闻早餐F】[华尔街见闻早餐FM-Radio | 2026年12月15日](https://wallstreetcn.com/articles/3788090) — 12-15 07:19 · 华尔街见闻
+- 【MiniMax推】[MiniMax推出M4高速版：智能水平不变，输出速度达原版2至3倍，API价格翻倍](https://wallstreetcn.com/articles/3788089) — 12-15 07:03 · 华尔街见闻
+- 【45秒直出、价格】[45秒直出、价格不到竞品一半！可灵4.5预览版突袭上线](https://wallstreetcn.com/articles/3788084) — 12-15 06:19 · 华尔街见闻
+- 【解读2026珠海】[解读2026珠海航展：航母编队终于成了六边形战士](http://www.infzm.com/contents/347191) — 12-15 04:55 · 南方周末
+- 【维舟的2026书】[维舟的2026书单 | 活出自我](http://www.infzm.com/contents/347195) — 12-15 04:55 · 南方周末
+- 【黄峥拟减持拼多多】[黄峥拟减持拼多多 套现5.6亿元](https://lingowhale.com/reader/web/6b20d0f284de7a13e19a3b50?channel_id=67cc08a59a4297b6148b2f44) — 12-15 04:20 · 财新
