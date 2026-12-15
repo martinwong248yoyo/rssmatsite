@@ -3,7 +3,7 @@
 - Updated articles this run: `0`
 - New articles inserted: `0`
 - Existing articles updated: `0`
-- Run time: `2026-12-16 00:00:48 CST` to `2026-12-16 00:30:49 CST`
+- Run time: `2026-12-16 02:01:28 CST` to `2026-12-16 02:32:21 CST`
 - Update command: `npm run refresh:yujing -- --headless`
 - Recent-days filter: `3`
 
