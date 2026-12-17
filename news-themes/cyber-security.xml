@@ -2,7 +2,67 @@
 <rss version="2.0"><channel>
 <title>科技 · AI › 网络安全事件</title>
 <link>https://martinwong248yoyo.github.io/rssmatsite/news-themes/cyber-security.xml</link>
-<description>2026-12-16 主题订阅：科技 · AI › 网络安全事件（0 篇）</description>
-<lastBuildDate>Wed, 16 Dec 2026 21:59:33 +0800</lastBuildDate>
+<description>2026-12-17 主题订阅：科技 · AI › 网络安全事件（2 篇）</description>
+<lastBuildDate>Thu, 17 Dec 2026 21:59:07 +0800</lastBuildDate>
 <generator>matAgent_InfoSource theme-classifier v2</generator>
+<item>
+<title>【美国数十家政府网】美国数十家政府网站被黑客攻击 AI加剧安防难度</title>
+<link>https://lingowhale.com/reader/web/6b236513210722d8181f67e0?channel_id=67cc08a59a4297b6148b2f44</link>
+<guid isPermaLink="true">https://lingowhale.com/reader/web/6b236513210722d8181f67e0?channel_id=67cc08a59a4297b6148b2f44</guid>
+<pubDate>Thu, 17 Dec 2026 03:55:00 +0800</pubDate>
+<source>财新</source>
+<description><![CDATA[<p>图片来自视觉中国</p>]]>
+<![CDATA[<p>攻击者还试图利用漏洞入侵至少1386台美军服务器，但所有尝试均告失败</p>]]>
+<![CDATA[<p>黑客利用微软漏洞，大规模攻入美国政府网站。近期，美国、以色列和英国的网络安全公司纷纷发布报告称，从黑客的工作记录中发现其利用微软系统的漏洞，攻入了美国联邦及地方政府机构的约80个网站服务器。</p>]]>
+<![CDATA[<p>本次攻击源于一个新漏洞的发现。 12月初，网络漏洞搜索机构Searchlight Cyber的研究员亚当·库斯（Adam Kues）借助OpenAI的网络安全模型，发现微软的互联网信息服务（IIS）软件上有一个严重的漏洞，攻击者借此无需通过身份验证，就能攻入网站服务器，然后远程控制网站内容。</p>]]>
+<![CDATA[<p>IIS是微软推出的服务器管理软件，广泛用于托管各类网站和网络应用。库斯将上述漏洞称为“NemesIIS”。</p>]]>
+<![CDATA[<p>12月2日，Searchlight Cyber和OpenAI联合将NemesIIS漏洞报告给微软，微软遂着手修补漏洞，并在12月8日公开披露了NemesIIS的补丁。</p>]]>
+<![CDATA[<p>……</p>]]></description>
+</item>
+<item>
+<title>【谷歌】谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化</title>
+<link>https://wallstreetcn.com/articles/3788279</link>
+<guid isPermaLink="true">https://wallstreetcn.com/articles/3788279</guid>
+<pubDate>Thu, 17 Dec 2026 02:34:22 +0800</pubDate>
+<source>华尔街见闻</source>
+<description><![CDATA[<p>随着AI辅助网络攻击激增，谷歌正将网络安全打造为AI商业化的新战场。</p>]]>
+<![CDATA[<p>12月16日， 谷歌宣布推出旗下迄今最先进的网络安全AI模型Gemini Titanium，具备漏洞发现、验证及修复等七项核心能力。据谷歌披露，在为期48小时的早期测试中，五名网络安全研究人员及研究团队借助该模型发现并报告了超过100个零日漏洞。</p>]]>
+<![CDATA[<p>考虑到模型兼具网络攻击与防御能力， 谷歌将通过新设立的Fairwind Beacon层级，向经过严格审核的合作伙伴开放Titanium，暂无计划将其作为主流Gemini模型向公众推出。 该模型API定价为每百万输入Token 6美元、每百万输出Token 30美元。</p>]]>
+<![CDATA[<p>据CNBC报道，谷歌将借助斥资320亿美元收购的网络安全公司Wiz，向更广泛的企业客户提供相关技术，为其巨额AI投资开辟新的变现渠道。华尔街正将网络安全视为继编程之后AI领域的下一大商业机遇，富国银行分析师预计，到2031年，网络安全相关AI支出将增至目前的六倍。</p>]]>
+<![CDATA[<p>截至发稿，谷歌周三盘中上涨0.2%。</p>]]>
+<![CDATA[<p><strong>48小时发现逾百个零日漏洞，多项性能测试领先</strong></p>]]>
+<![CDATA[<p>谷歌表示，随着攻击者开始利用AI智能体实现网络攻击自动化，传统防御手段已不足以应对日益复杂的安全威胁。Titanium旨在突破通用AI模型能够安全提供的能力上限，覆盖漏洞发现、漏洞利用验证、渗透测试、漏洞修复、恶意软件逆向工程、企业安全运营及AI红队测试七大领域。</p>]]>
+<![CDATA[<p>据谷歌披露，Titanium在SEC-bench Pro漏洞发现基准测试中的单次尝试成功率达到92.2%，在SRE-Bench逆向工程测试中的成功率达到99.2%，渗透测试表现较最新通用模型Gemini 4 Neon提升14.6个百分点。</p>]]>
+<![CDATA[<p>谷歌已开始在部分内部团队部署Titanium。 在Chromium代码库测试中，该模型发现的经验证漏洞数量达到同级别竞争模型的五倍，其中包括140个此前未知的漏洞。 在超过97%的测试案例中，其生成的修复补丁质量优于其他参与测试的领先模型。</p>]]>
+<![CDATA[<p>在企业安全运营方面，Titanium在真实客户警报及模拟事件根因分析测试中的准确率分别达到85.2%和79.9%，运行速度超过此前表现最佳模型的2.3倍。谷歌正计划将其整合至Google Security Operations工作流程。</p>]]>
+<![CDATA[<p>谷歌旗下网络安全咨询机构Mandiant的测试也显示，Titanium能够在不到两小时内完成复杂模拟企业网络中的全部已知权限提升路径测试，达到资深红队人员的表现水平。</p>]]>
+<![CDATA[<p>在外部测试中， 五名安全研究人员及研究团队仅用48小时便发现并报告了超过100个零日漏洞，涉及开源软件、网络框架及其他关键系统，相关漏洞均已进入负责任披露流程。</p>]]>
+<![CDATA[<p>参与企业端早期测试的合作伙伴包括CrowdStrike、Fortinet、Palo Alto Networks、SentinelOne、Snowflake、Zscaler等九家公司。</p>]]>
+<![CDATA[<p><strong>借力320亿美元收购，谷歌拓展AI变现渠道</strong></p>]]>
+<![CDATA[<p>Wiz成为谷歌此次推进网络安全AI商业化的重要载体。</p>]]>
+<![CDATA[<p>据CNBC报道，Wiz此前使用Gemini 4 Neon对一个关键代码库进行了超过400小时的扫描，直至无法发现新的漏洞，而Titanium仅用10小时便在同一代码库中发现了更多漏洞。</p>]]>
+<![CDATA[<p>谷歌计划将Titanium整合至Wiz旗下AI渗透测试工具Red Agent，该产品目前处于非公开预览阶段。Wiz还将利用Titanium扩展多智能体协同安全测试能力，并通过旗下Scan for Good项目为关键基础设施提供免费的安全保护。</p>]]>
+<![CDATA[<p>未来数周，谷歌还将通过自动化漏洞发现及修复工具CodeMender，向Fairwind Beacon合作伙伴提供Titanium，并寻求通过上述产品逐步扩大模型的企业客户覆盖范围。</p>]]>
+<![CDATA[<p>谷歌于今年3月完成对Wiz的320亿美元收购，为其史上最大规模收购交易。</p>]]>
+<![CDATA[<p>Wiz为谷歌提供了OpenAI和Anthropic等独立AI公司所不具备的成熟网络安全业务。通过Wiz销售Titanium相关服务，谷歌有望同时推动两项高成本投资实现回报，并向投资者证明其AI支出能够在云基础设施业务之外创造收入。</p>]]>
+<![CDATA[<p>富国银行分析师在周一发布的研报中预计， 随着AI技术本身催生新的网络安全威胁，企业防御需求将持续增长，到2031年，网络安全相关AI支出将增至目前的六倍。</p>]]>
+<![CDATA[<p><strong>严格限制访问权限，AI巨头面临安全与商业化权衡</strong></p>]]>
+<![CDATA[<p>谷歌此次新增的Fairwind Beacon层级主要面向关键基础设施运营商、盟国政府及获授权的安全研究和红队测试机构，申请者须满足更严格的准入标准和安全要求。</p>]]>
+<![CDATA[<p>谷歌表示，Titanium保留了Gemini 4系列模型针对严重危害及防止模型蒸馏的核心安全机制，同时允许获批合作伙伴针对授权网络安全测试调整相关限制。</p>]]>
+<![CDATA[<p>在防范间接提示词注入攻击方面，Titanium在Gray Swan最新基准测试中的受攻击成功率仅为0.3%，较Gemini 4 Neon的2.3%显著下降。</p>]]>
+<![CDATA[<p>Google DeepMind负责Gemini安全业务的Raluca Ada Popa在媒体简报会上表示：</p>]]>
+<![CDATA[<p>防御者必须覆盖每一个漏洞、每一处弱点，而攻击者只需要找到其中一个。</p>]]>
+<![CDATA[<p>Popa表示，谷歌有意将部分最先进的网络安全能力排除在面向公众的Gemini模型之外，并集中于Titanium，目前没有将其作为主流Gemini模型推出的计划。</p>]]>
+<![CDATA[<p>与此同时，Anthropic和OpenAI也在限制旗下最先进网络安全模型的访问权限。本月早些时候，两家公司进一步限制顶级模型协助用户研究广泛使用的加密技术，引发学术界争议。</p>]]>
+<![CDATA[<p>包括图灵奖得主Martin Hellman在内的逾300名密码学研究人员已签署公开信，呼吁解除相关限制。他们认为，由于攻击者可以利用其他模型寻找相同漏洞，限制防御者使用先进AI工具反而可能使攻击者获得优势。</p>]]>
+<![CDATA[<p><strong>美国强化网络安全监管，政府投入同步加码</strong></p>]]>
+<![CDATA[<p>前沿AI模型的网络安全风险也正受到美国监管部门的密切关注。</p>]]>
+<![CDATA[<p>据CNBC报道， 谷歌迄今主动限制旗下最先进网络安全模型的访问权限，而特朗普政府今年早些时候已要求OpenAI和Anthropic仅向政府批准的客户开放其最新网络安全模型。</p>]]>
+<![CDATA[<p>美国参议院周一提出一项两党法案，拟授权政府出于国家安全考虑，暂时叫停最先进AI模型的部署。</p>]]>
+<![CDATA[<p>谷歌发言人表示，公司已向英国AI安全研究所及美国AI标准与创新中心提供部分版本的Gemini 4系列模型，并就前沿网络安全模型的开发与部署同政府专家保持密切协调。</p>]]>
+<![CDATA[<p>近期，苹果、微软、多家大型银行及美国联邦航空管理局相继遭遇技术故障。特朗普政府11月表示，没有证据表明这些故障源于网络攻击。不过，白宫上周五发布备忘录，要求联邦机构评估网络安全风险，并制定淘汰老旧系统的计划。</p>]]>
+<![CDATA[<p>据摩根士丹利周一发布的研报，美国国会还为国防部安排了20亿美元的网络安全及AI相关资金。</p>]]>
+<![CDATA[<p>此次发布也是Google DeepMind加快模型迭代的一部分。在不到两个月的时间内，该公司已推出四款Gemini 4系列核心模型。Popa认为，率先让防御者获得前沿AI工具，将有助于企业更安全地开发和部署软件。</p>]]>
+<![CDATA[<p>本文来自华尔街见闻，欢迎下载APP查看更多</p>]]></description>
+</item>
 </channel></rss>
